@@ -14,8 +14,8 @@
 <meta name="geo.region" content="AU-ACT" />
 <meta name="geo.placename" content="Canberra" />
 <link rel="canonical" href="https://yapingqu.com.au/" />
-<link rel="alternate" hreflang="en" href="https://yapingqu.com.au/" />
-<link rel="alternate" hreflang="zh-CN" href="https://yapingqu.com.au/" />
+<link rel="alternate" hreflang="en" href="https://yapingqu.com.au/?lang=en" />
+<link rel="alternate" hreflang="zh-CN" href="https://yapingqu.com.au/?lang=zh" />
 <link rel="alternate" hreflang="x-default" href="https://yapingqu.com.au/" />
 <!-- Open Graph -->
 <meta property="og:type" content="profile" />
@@ -55,6 +55,7 @@
       "jobTitle": "Government-Registered Driving Instructor",
       "email": "mailto:yapingqu.work@gmail.com",
       "telephone": "+61-425-404-920",
+      "areaServed": { "@type": "City", "name": "Canberra" },
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Canberra",
@@ -225,7 +226,7 @@ h1 .gold{background:linear-gradient(100deg,var(--gold2),var(--gold) 45%,#f0dca6 
 /* SECTIONS */
 .section{max-width:1180px;margin:0 auto;padding:72px 20px 8px}
 .kicker{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold-deep);font-weight:800;display:flex;align-items:center;gap:12px}
-.kicker::after{content:"";height:1px;width:56px;background:linear-gradient(90deg,var(--gold),transparent)}
+.kicker::after{content:"";height:1px;width:56px;background:linear-gradient(90deg,var(--gold-deep),transparent)}
 h2{font-family:var(--font-display);font-size:clamp(28px,4vw,44px);line-height:1.3;margin:14px 0 12px;font-weight:500}
 .lede{color:var(--muted);font-size:16px;max-width:68ch}
 .about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;margin-top:28px}
@@ -251,13 +252,13 @@ h2{font-family:var(--font-display);font-size:clamp(28px,4vw,44px);line-height:1.
 .pillar p{color:var(--muted);font-size:15px;margin:0 0 14px}
 .pillar ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:14.5px;font-weight:600}
 .pillar li{padding-left:22px;position:relative}
-.pillar li::before{content:"◆";position:absolute;left:0;color:var(--gold);font-size:10px;top:5px}
+.pillar li::before{content:"◆";position:absolute;left:0;color:var(--gold-deep);font-size:10px;top:5px}
 /* TIMELINE */
 .timeline{margin-top:36px;position:relative;padding-left:28px}
-.timeline::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--gold),rgba(216,174,85,.15))}
+.timeline::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--gold-deep),rgba(112,82,28,.18))}
 .t-item{position:relative;padding:0 0 30px 18px}
-.t-item::before{content:"";position:absolute;left:-27px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3.5px solid var(--gold)}
-.t-item .yr{font-family:var(--font-display);font-weight:800;color:var(--gold-deep);font-size:15px;letter-spacing:.14em}
+.t-item::before{content:"";position:absolute;left:-27px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3.5px solid var(--gold-deep)}
+.t-item .yr{font-family:var(--font-display);font-weight:800;color:var(--gold-deep);font-size:15px;letter-spacing:.14em;white-space:nowrap}
 .t-item h3{margin:4px 0 6px;font-size:19px}
 .t-item p{margin:0;color:var(--muted);max-width:72ch;font-size:15.5px}
 /* WORKS */
@@ -296,8 +297,8 @@ h2{font-family:var(--font-display);font-size:clamp(28px,4vw,44px);line-height:1.
 .btn-navy{background:var(--navy);color:#fff}
 .btn-navy:hover{background:var(--navy2)}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-.chips span{border:1px solid var(--line);background:var(--card);padding:9px 16px;border-radius:999px;font-size:14px;font-weight:700}
-.chips span i{font-style:normal;color:var(--gold-deep);margin-right:7px}
+.chips>span{border:1px solid var(--line);background:var(--card);padding:9px 16px;border-radius:999px;font-size:14px;font-weight:700}
+.chips>span i{font-style:normal;color:var(--gold-deep);margin-right:7px}
 /* CTA / FOOTER */
 section[id],.cta[id]{scroll-margin-top:84px}
 .cta{margin:72px auto 0;max-width:1180px;padding:0 20px 70px}
@@ -316,12 +317,19 @@ section[id],.cta[id]{scroll-margin-top:84px}
 .contact-card-xhs:hover{border-color:#ff8a97;background:rgba(255,36,66,.09)}
 .contact-card-xhs .cc-label{color:#ff9aa3}
 .cta-in .lesson-rates{margin:20px auto 0;padding:14px 16px;border:1px solid rgba(216,174,85,.45);border-radius:12px;background:rgba(255,255,255,.06);color:#fff;font-size:15px;line-height:1.6}
-.qr-card{max-width:400px;margin:26px auto 0;text-align:center}
+.qr-card{max-width:260px;margin:26px auto 0;text-align:center}
 .qr-card img{width:100%;height:auto;display:block;border-radius:16px;border:1px solid rgba(216,174,85,.45)}
 .qr-card figcaption{margin-top:12px;font-size:.92rem;color:rgba(255,255,255,.78);line-height:1.55}
 .cta-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
 footer{border-top:1px solid var(--line);padding:26px 20px 40px;text-align:center;color:var(--muted);font-size:13.5px}
 footer a{color:var(--gold-deep);font-weight:700;text-decoration:none}
+.nowrap{white-space:nowrap}
+html[lang="en"] .nav-links a{letter-spacing:.02em}
+html[lang="zh-CN"] .nav-links a{letter-spacing:0}
+html[lang="zh-CN"] .brand span{letter-spacing:.14em}
+.copy-btn{margin-top:12px;border:1px solid rgba(216,174,85,.65);background:rgba(216,174,85,.12);color:var(--gold2);border-radius:999px;padding:10px 22px;font-weight:800;cursor:pointer;font-size:14px;min-height:48px}
+.copy-btn:hover{background:var(--gold);color:#06121f}
+.vcf-row{margin-top:14px;text-align:center}
 /* REVEAL */
 .reveal{opacity:1;transform:translateY(18px);transition:transform .8s ease}
 .reveal.in{transform:none}
@@ -390,7 +398,7 @@ footer a{color:var(--gold-deep);font-weight:700;text-decoration:none}
   <h2 data-en="Accounting graduate, former early-childhood educator, mother of two." data-zh="会计硕士出身，曾任幼儿教师，也是两个孩子的母亲。">Accounting graduate, former early-childhood educator, mother of two.</h2>
   <div class="about-grid">
     <div class="about-copy">
-      <p data-en="I am Anna Qu (Qu Yaping 曲亚平), a driving instructor based in Canberra. I hold a Master of Accounting from the Australian National University (2014–2016) and a Bachelor of International Trade and Economics from Yantai University (2010–2014). Accounting trained me to be precise and organised; my years as an early childhood educator at YWCA Canberra — where I also completed a Certificate in Early Childhood Education and Care (2018–2020) — taught me to put learners at ease and build skills one step at a time." data-zh="我是曲亚平（Anna Qu），堪培拉驾驶教练，持有澳洲国立大学会计硕士学位（2014–2016 年）与烟台大学国际经济与贸易学士学位（2010–2014 年）。会计专业赋予我严谨细致的作风；在 YWCA Canberra 任幼儿教师期间（并取得幼儿教育证书，2018–2020 年），我学会了如何让学员放松心态、循序渐进地掌握技能。">I am Anna Qu (Qu Yaping 曲亚平), a driving instructor based in Canberra. I hold a Master of Accounting from the Australian National University (2014–2016) and a Bachelor of International Trade and Economics from Yantai University (2010–2014). Accounting trained me to be precise and organised; my years as an early childhood educator at YWCA Canberra — where I also completed a Certificate in Early Childhood Education and Care (2018–2020) — taught me to put learners at ease and build skills one step at a time.</p>
+      <p data-en="I am Anna Qu (Qu Yaping 曲亚平), a driving instructor based in Canberra. I hold a Master of Accounting from the Australian National University (<span class='nowrap'>2014–2016</span>) and a Bachelor of International Trade and Economics from Yantai University (<span class='nowrap'>2010–2014</span>). Accounting trained me to be precise and organised; my years as an early childhood educator at YWCA Canberra — where I also completed a Certificate in Early Childhood Education and Care (<span class='nowrap'>2018–2020</span>) — taught me to put learners at ease and build skills one step at a time." data-zh="我是曲亚平（Anna Qu），堪培拉驾驶教练，持有澳洲国立大学会计硕士学位（<span class='nowrap'>2014–2016</span> 年）与烟台大学国际经济与贸易学士学位（<span class='nowrap'>2010–2014</span> 年）。会计专业赋予我严谨细致的作风；在 YWCA Canberra 任幼儿教师期间（并取得幼儿教育证书，<span class='nowrap'>2018–2020</span> 年），我学会了如何让学员放松心态、循序渐进地掌握技能。">I am Anna Qu (Qu Yaping 曲亚平), a driving instructor based in Canberra. I hold a Master of Accounting from the Australian National University (<span class='nowrap'>2014–2016</span>) and a Bachelor of International Trade and Economics from Yantai University (<span class='nowrap'>2010–2014</span>). Accounting trained me to be precise and organised; my years as an early childhood educator at YWCA Canberra — where I also completed a Certificate in Early Childhood Education and Care (<span class='nowrap'>2018–2020</span>) — taught me to put learners at ease and build skills one step at a time.</p>
       <p data-en="In 2021, I founded Anna's Driver Training Services and began teaching as a government-registered instructor with ACT Golden Driving School (堪培拉金牌驾校). Five years on, my work covers government driving-test preparation and learner logbook sign-off, in English and Mandarin. Most of my learners are complete beginners, or drivers who feel anxious behind the wheel." data-zh="2021 年，我创办 Anna's Driver Training Services，成为堪培拉金牌驾校的政府注册教练，执教至今五年。教学内容涵盖政府路考培训与 logbook 签核，提供中英文双语授课。学员以零基础新手及容易紧张者为主。">In 2021, I founded Anna's Driver Training Services and began teaching as a government-registered instructor with ACT Golden Driving School (堪培拉金牌驾校). Five years on, my work covers government driving-test preparation and learner logbook sign-off, in English and Mandarin. Most of my learners are complete beginners, or drivers who feel anxious behind the wheel.</p>
       <p data-en="My students often say the same thing: with Anna, there is no need to fear mistakes. I break every manoeuvre into clear steps — the reasoning first, then the technique — and I never raise my voice. Confidence is not innate; it is built lesson by lesson, until you can drive independently and safely." data-zh="学员们常说：跟 Anna 学车，不必怕犯错。我将每个驾驶动作拆解为清晰的步骤，先讲原理，再练方法，从不疾言厉色。信心并非天生，而是逐节课积累而成，直至能够独立、安全地驾驶。">My students often say the same thing: with Anna, there is no need to fear mistakes. I break every manoeuvre into clear steps — the reasoning first, then the technique — and I never raise my voice. Confidence is not innate; it is built lesson by lesson, until you can drive independently and safely.</p>
       <p data-en="I am also a mother of two young children. My husband, Tony (Liu Kun 刘坤), is a driving instructor, and together we run ACT Golden Driving School. Motherhood taught me what learners truly want from a lesson: to get home safely. I teach every student as I would my own family." data-zh="我也是两个孩子的母亲。丈夫刘坤（Tony）同为驾驶教练，我们共同经营堪培拉金牌驾校。为人母后，我更明白学员学车的初衷：平安到家。我以对待家人的标准，认真教好每一位学员。">I am also a mother of two young children. My husband, Tony (Liu Kun 刘坤), is a driving instructor, and together we run ACT Golden Driving School. Motherhood taught me what learners truly want from a lesson: to get home safely. I teach every student as I would my own family.</p>
@@ -401,6 +409,7 @@ footer a{color:var(--gold-deep);font-weight:700;text-decoration:none}
       <div class="sig">
         <div><span data-en="Name" data-zh="姓名">Name</span><b data-en="Anna Qu · Qu Yaping 曲亚平" data-zh="曲亚平 · Anna Qu">Anna Qu · Qu Yaping 曲亚平</b></div>
         <div><span data-en="Based in" data-zh="现居">Based in</span><b>Canberra, ACT</b></div>
+        <div><span data-en="Service area" data-zh="覆盖区域">Service area</span><b data-en="Canberra, ACT" data-zh="堪培拉 Canberra, ACT">Canberra, ACT</b></div>
         <div><span data-en="Education" data-zh="学历">Education</span><b data-en="Master of Accounting · ANU" data-zh="会计硕士 · 澳洲国立大学">Master of Accounting · ANU</b></div>
         <div><span data-en="Profession" data-zh="职业">Profession</span><b data-en="Registered Instructor & Founder" data-zh="政府注册教练 · 创办人">Registered Instructor &amp; Founder</b></div>
         <div><span data-en="Business" data-zh="创办">Business</span><b>Anna's Driver Training Services</b></div>
@@ -421,9 +430,9 @@ footer a{color:var(--gold-deep);font-weight:700;text-decoration:none}
       <h3 data-en="Master of Accounting, ANU" data-zh="澳洲国立大学会计硕士">Master of Accounting, ANU</h3>
       <p data-en="My studies span accounting, international trade, and early childhood education — a combination that serves driving instruction well: precision with detail, clear communication, and patience." data-zh="我的学习背景涵盖会计、国际经济与贸易及幼儿教育，三者恰为驾驶教学所需：注重细节、表达清晰、耐心充足。">My studies span accounting, international trade, and early childhood education — a combination that serves driving instruction well: precision with detail, clear communication, and patience.</p>
       <ul>
-        <li data-en="Master of Accounting — Australian National University, 2014–2016" data-zh="会计硕士 — 澳洲国立大学，2014–2016 年">Master of Accounting — Australian National University, 2014–2016</li>
-        <li data-en="Bachelor of International Trade & Economics — Yantai University, 2010–2014" data-zh="国际经济与贸易学士 — 烟台大学，2010–2014 年">Bachelor of International Trade &amp; Economics — Yantai University, 2010–2014</li>
-        <li data-en="Certificate in Early Childhood Education and Care — YWCA Canberra, 2018–2020" data-zh="幼儿教育证书 — YWCA Canberra，2018–2020 年">Certificate in Early Childhood Education and Care — YWCA Canberra, 2018–2020</li>
+        <li data-en="Master of Accounting — Australian National University, <span class='nowrap'>2014–2016</span>" data-zh="会计硕士 — 澳洲国立大学，<span class='nowrap'>2014–2016</span> 年">Master of Accounting — Australian National University, <span class='nowrap'>2014–2016</span></li>
+        <li data-en="Bachelor of International Trade & Economics — Yantai University, <span class='nowrap'>2010–2014</span>" data-zh="国际经济与贸易学士 — 烟台大学，<span class='nowrap'>2010–2014</span> 年">Bachelor of International Trade &amp; Economics — Yantai University, <span class='nowrap'>2010–2014</span></li>
+        <li data-en="Certificate in Early Childhood Education and Care — YWCA Canberra, <span class='nowrap'>2018–2020</span>" data-zh="幼儿教育证书 — YWCA Canberra，<span class='nowrap'>2018–2020</span> 年">Certificate in Early Childhood Education and Care — YWCA Canberra, <span class='nowrap'>2018–2020</span></li>
       </ul>
     </article>
     <article class="pillar">
@@ -456,8 +465,8 @@ footer a{color:var(--gold-deep);font-weight:700;text-decoration:none}
   <div class="timeline">
     <div class="t-item"><div class="yr">2010 — 2014</div><h3 data-en="Yantai University — bachelor's degree" data-zh="烟台大学 — 本科学位">Yantai University — bachelor's degree</h3><p data-en="Completed a Bachelor of International Trade and Economics at Yantai University, China (Sep 2010 – Jun 2014), developing the rigour and attention to detail that still define her work." data-zh="于烟台大学取得国际经济与贸易学士学位（2010 年 9 月–2014 年 6 月），自此养成严谨细致的工作习惯。">Completed a Bachelor of International Trade and Economics at Yantai University, China (Sep 2010 – Jun 2014), developing the rigour and attention to detail that still define her work.</p></div>
     <div class="t-item"><div class="yr">2014 — 2016</div><h3 data-en="Master of Accounting — ANU" data-zh="澳洲国立大学 — 会计硕士">Master of Accounting — ANU</h3><p data-en="Relocated to Canberra and completed a Master of Accounting at the Australian National University (Jul 2014 – Jul 2016). Canberra has been her home ever since." data-zh="赴堪培拉深造，于澳洲国立大学取得会计硕士学位（2014 年 7 月–2016 年 7 月），此后定居于此。">Relocated to Canberra and completed a Master of Accounting at the Australian National University (Jul 2014 – Jul 2016). Canberra has been her home ever since.</p></div>
-    <div class="t-item"><div class="yr">2015 — 2019</div><h3 data-en="Early career in Canberra" data-zh="职业生涯的起步阶段">Early career in Canberra</h3><p data-en="Began her career in frontline roles — crewmember at Subway Belconnen (2015–2017), then store manager at Caseway Gungahlin (2017–2019). Working with people from all walks of life built the patience and communication skills she brings to teaching today." data-zh="从一线岗位起步：先后任 Subway Belconnen 店员（2015–2017 年）与 Caseway Gungahlin 店长（2017–2019 年）。与各界人士打交道的经历，磨练出她今日教学中的耐心与沟通能力。">Began her career in frontline roles — crewmember at Subway Belconnen (2015–2017), then store manager at Caseway Gungahlin (2017–2019). Working with people from all walks of life built the patience and communication skills she brings to teaching today.</p></div>
-    <div class="t-item"><div class="yr">2018 — 2020</div><h3 data-en="Early childhood educator — YWCA Canberra" data-zh="YWCA Canberra — 幼儿教师">Early childhood educator — YWCA Canberra</h3><p data-en="Qualified in early childhood education through YWCA Canberra (2018–2020) and worked as an early childhood educator. The patience she developed in those years remains central to her teaching." data-zh="于 YWCA Canberra 取得幼儿教育证书（2018–2020 年）并从事幼儿教育工作。那段经历培养的耐心，至今仍是她教学的核心。">Qualified in early childhood education through YWCA Canberra (2018–2020) and worked as an early childhood educator. The patience she developed in those years remains central to her teaching.</p></div>
+    <div class="t-item"><div class="yr">2015 — 2019</div><h3 data-en="Early career in Canberra" data-zh="职业生涯的起步阶段">Early career in Canberra</h3><p data-en="Began her career in frontline roles — crewmember at Subway Belconnen (<span class='nowrap'>2015–2017</span>), then store manager at Caseway Gungahlin (<span class='nowrap'>2017–2019</span>). Working with people from all walks of life built the patience and communication skills she brings to teaching today." data-zh="从一线岗位起步：先后任 Subway Belconnen 店员（<span class='nowrap'>2015–2017</span> 年）与 Caseway Gungahlin 店长（<span class='nowrap'>2017–2019</span> 年）。与各界人士打交道的经历，磨练出她今日教学中的耐心与沟通能力。">Began her career in frontline roles — crewmember at Subway Belconnen (<span class='nowrap'>2015–2017</span>), then store manager at Caseway Gungahlin (<span class='nowrap'>2017–2019</span>). Working with people from all walks of life built the patience and communication skills she brings to teaching today.</p></div>
+    <div class="t-item"><div class="yr">2018 — 2020</div><h3 data-en="Early childhood educator — YWCA Canberra" data-zh="YWCA Canberra — 幼儿教师">Early childhood educator — YWCA Canberra</h3><p data-en="Qualified in early childhood education through YWCA Canberra (<span class='nowrap'>2018–2020</span>) and worked as an early childhood educator. The patience she developed in those years remains central to her teaching." data-zh="于 YWCA Canberra 取得幼儿教育证书（<span class='nowrap'>2018–2020</span> 年）并从事幼儿教育工作。那段经历培养的耐心，至今仍是她教学的核心。">Qualified in early childhood education through YWCA Canberra (<span class='nowrap'>2018–2020</span>) and worked as an early childhood educator. The patience she developed in those years remains central to her teaching.</p></div>
     <div class="t-item"><div class="yr">2021</div><h3 data-en="Anna's Driver Training Services begins" data-zh="Anna's Driver Training Services 创办">Anna's Driver Training Services begins</h3><p data-en="Founded Anna's Driver Training Services and began teaching as a government-registered driving instructor, bringing her precision and patience to driver training." data-zh="创办 Anna's Driver Training Services，成为政府注册驾驶教练，将严谨与耐心带入驾驶教学。">Founded Anna's Driver Training Services and began teaching as a government-registered driving instructor, bringing her precision and patience to driver training.</p></div>
     <div class="t-item"><div class="yr">TODAY</div><h3 data-en="Running ACT Golden Driving School, together" data-zh="与丈夫共同经营堪培拉金牌驾校">Running ACT Golden Driving School, together</h3><p data-en="Today, Anna teaches alongside her husband Tony at ACT Golden Driving School (堪培拉金牌驾校). On Xiaohongshu, as “堪培拉金牌驾校 Anna 教练”, she shares driving-test guidance and Canberra life with more than 2,000 followers." data-zh="如今，Anna 与丈夫刘坤共同执教于堪培拉金牌驾校，并在小红书以“堪培拉金牌驾校 Anna 教练”为名，分享路考要点与堪培拉生活，粉丝逾 2,000 人。">Today, Anna teaches alongside her husband Tony at ACT Golden Driving School (堪培拉金牌驾校). On Xiaohongshu, as “堪培拉金牌驾校 Anna 教练”, she shares driving-test guidance and Canberra life with more than 2,000 followers.</p></div>
   </div>
@@ -528,7 +537,6 @@ footer a{color:var(--gold-deep);font-weight:700;text-decoration:none}
     <figure class="g-item g-big" style="margin:0"><img src="assets/gallery-03.jpg" alt="Anna in her wedding dress holding a bouquet, laughing with Tony in a navy suit on rocks by the sea" style="object-position:center 20%" /><figcaption><span data-en="Our wedding day" data-zh="我们的婚礼">Our wedding day</span><span data-en="A seaside wedding" data-zh="海边婚礼">A seaside wedding</span></figcaption></figure>
     <figure class="g-item" style="margin:0"><img src="assets/gallery-04.jpg" alt="Anna in a veil and crown holding her bouquet by Sydney Harbour, eyes closed in soft light" style="object-position:center 20%" /><figcaption><span data-en="The bride" data-zh="新娘">The bride</span><span data-en="Sydney Harbour" data-zh="悉尼港边">Sydney Harbour</span></figcaption></figure>
     <figure class="g-item" style="margin:0"><img src="assets/gallery-05.jpg" alt="Studio portrait of Anna smiling in her navy instructor top against a dark backdrop" style="object-position:center 20%" /><figcaption><span data-en="Anna · Studio portrait" data-zh="Anna · 形象照">Anna · Studio portrait</span><span data-en="Instructor portrait" data-zh="教练形象照">Instructor portrait</span></figcaption></figure>
-    <figure class="g-item" style="margin:0"><img src="assets/gallery-06.jpg" alt="Formal ID portrait of Anna in a black suit and white shirt against a white background" style="object-position:center 20%" /><figcaption><span data-en="Anna · Formal portrait" data-zh="Anna · 证件照">Anna · Formal portrait</span><span data-en="Simple and professional" data-zh="简洁 · 专业">Simple and professional</span></figcaption></figure>
     <figure class="g-item" style="margin:0"><img src="assets/gallery-01.jpg" alt="Anna and Tony presenting at the Chinese Embassy in Canberra, seated before Chinese and Australian flags" style="object-position:center 20%" /><figcaption><span data-en="At the Chinese Embassy" data-zh="在中国大使馆">At the Chinese Embassy</span><span data-en="Briefing staff, two years running" data-zh="连续两年为馆员讲课">Briefing staff, two years running</span></figcaption></figure>
   </div>
   <div class="chips">
@@ -568,6 +576,7 @@ footer a{color:var(--gold-deep);font-weight:700;text-decoration:none}
       <img src="assets/contact-qr.png" alt="Anna Qu contact QR card — scan to save contact, or scan to book at actgds.com.au" width="1100" height="1280" loading="lazy">
       <figcaption data-en="Scan to save my contact card, or scan the smaller code to book on the school website (actgds.com.au)." data-zh="扫码存我的联系人（带头像），或扫小码上官网约课（actgds.com.au）。">Scan to save my contact card, or scan the smaller code to book on the school website (actgds.com.au).</figcaption>
     </figure>
+    <div class="vcf-row"><a class="btn btn-ghost" href="assets/anna-qu.vcf" download="anna-qu.vcf" data-en="Save contact (.vcf)" data-zh="保存联系人（.vcf）">Save contact (.vcf)</a></div>
     <div class="cta-row">
       <a class="btn btn-gold" href="https://actgds.com.au/book?coach=anna&utm_source=yapingqu&utm_medium=personal-site&utm_campaign=coach-profile" target="_blank" rel="noopener" data-en="Book a lesson" data-zh="预约课程">Book a lesson</a>
       <a class="btn btn-ghost" href="https://actgds.com.au/about?utm_source=yapingqu&utm_medium=personal-site&utm_campaign=coach-profile" target="_blank" rel="noopener" data-en="Meet your instructors first" data-zh="先看看教练介绍">Meet your instructors first</a>
@@ -597,12 +606,14 @@ footer a{color:var(--gold-deep);font-weight:700;text-decoration:none}
       if (v) els[i].innerHTML = v;
     }
     btn.textContent = (l === 'zh') ? 'EN' : '中文';
+    try{ var u = new URL(window.location.href); u.searchParams.set('lang', l); window.history.replaceState(null, '', u); }catch(e){}
   }
   btn.addEventListener('click', function(){ apply(lang === 'en' ? 'zh' : 'en'); });
   // Auto-detect: Chinese system -> Chinese, otherwise English
   try{
-    var nav = (navigator.language || 'en').toLowerCase();
-    if (nav.indexOf('zh') === 0) apply('zh');
+    var q = new URLSearchParams(window.location.search).get('lang');
+    if (q){ q = q.toLowerCase(); if (q.indexOf('zh') === 0) apply('zh'); else if (q.indexOf('en') === 0) apply('en'); }
+    else { var nav = (navigator.language || 'en').toLowerCase(); if (nav.indexOf('zh') === 0) apply('zh'); }
   }catch(e){}
 
   // Scroll progress
@@ -623,7 +634,8 @@ footer a{color:var(--gold-deep);font-weight:700;text-decoration:none}
   function animateCount(el){
     var target = parseInt(el.getAttribute('data-count'), 10);
     if (isNaN(target) || target > 999) return; // leave years like 2021 static
-    var start = null, dur = 1200;
+    var start = null, dur = 380;
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches){ el.textContent = target; return; }
     function step(ts){
       if (!start) start = ts;
       var p = Math.min((ts - start) / dur, 1);
