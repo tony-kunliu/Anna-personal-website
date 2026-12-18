@@ -7,7 +7,7 @@ since 2021.
 - Bilingual (English / Chinese, auto-detected from the visitor's language)
 - Contact: 0425 404 920 · yapingqu.work@gmail.com
 - Xiaohongshu: 94582402819 （堪培拉金牌驾校 Anna 教练）
-- Driving school: https://actgds.com
+- Driving school: https://actgds.com.au
 
 ## Files
 
